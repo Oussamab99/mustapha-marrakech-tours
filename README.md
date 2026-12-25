@@ -16,14 +16,19 @@ and multi-day Sahara itineraries from Marrakech.
 No prices, no payment — the site sends a **booking request** only. Mustapha
 confirms availability and price directly with the customer on WhatsApp.
 
-## Status: PLACEHOLDER CONTENT
+## Content
 
-The service catalogue PDF has not been added yet. All service names,
-itineraries, timings and included/excluded items in `js/data.js` are
-`[placeholders]` and must be replaced with the real catalogue content.
+All service names, itineraries, timings and included/excluded items in
+`js/data.js` come from Mustapha's service catalogue. Day excursions and short
+experiences list no included/excluded items in the catalogue, so their detail
+views show a note asking the customer to confirm the details with Mustapha.
 
 ## Editing the services
 
 All tour data lives in `js/data.js` (`SERVICES` array). Add, remove or edit
 entries there — the cards, filters and detail views update automatically.
-Every push to `main` re-publishes the site on GitHub Pages.
+
+## Deployment
+
+The site is published with GitHub Pages from the `main` branch
+(Settings → Pages → Deploy from a branch → main / root).

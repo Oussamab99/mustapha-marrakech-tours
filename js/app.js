@@ -86,19 +86,36 @@
       "</div>" +
       '<p class="detail-desc">' + escapeHtml(s.description) + "</p>" +
 
-      '<div class="detail-section"><h3>Itinerary</h3><ul class="itinerary">' +
-      s.itinerary.map(function (step) {
-        return '<li><span class="t">' + escapeHtml(step.time) + "</span><span>" + escapeHtml(step.text) + "</span></li>";
-      }).join("") +
-      "</ul></div>" +
+      (s.highlights && s.highlights.length
+        ? '<div class="detail-section"><h3>Highlights</h3><ul class="includes">' +
+          s.highlights.map(function (h) { return "<li>" + escapeHtml(h) + "</li>"; }).join("") +
+          "</ul></div>"
+        : "") +
 
-      '<div class="detail-section"><h3>What&rsquo;s included</h3><ul class="includes">' +
-      s.includes.map(function (i) { return "<li>" + escapeHtml(i) + "</li>"; }).join("") +
-      "</ul></div>" +
+      (s.itinerary && s.itinerary.length
+        ? '<div class="detail-section"><h3>Itinerary</h3><ul class="itinerary">' +
+          s.itinerary.map(function (step) {
+            return '<li><span class="t">' + escapeHtml(step.time) + "</span><span>" + escapeHtml(step.text) + "</span></li>";
+          }).join("") +
+          "</ul></div>"
+        : "") +
 
-      '<div class="detail-section"><h3>Not included</h3><ul class="excludes">' +
-      s.excludes.map(function (i) { return "<li>" + escapeHtml(i) + "</li>"; }).join("") +
-      "</ul></div>" +
+      (s.includes && s.includes.length
+        ? '<div class="detail-section"><h3>What&rsquo;s included</h3><ul class="includes">' +
+          s.includes.map(function (i) { return "<li>" + escapeHtml(i) + "</li>"; }).join("") +
+          "</ul></div>"
+        : "") +
+
+      (s.excludes && s.excludes.length
+        ? '<div class="detail-section"><h3>Not included</h3><ul class="excludes">' +
+          s.excludes.map(function (i) { return "<li>" + escapeHtml(i) + "</li>"; }).join("") +
+          "</ul></div>"
+        : "") +
+
+      (!(s.includes && s.includes.length) && !(s.excludes && s.excludes.length)
+        ? '<div class="detail-note">💬 The catalogue does not list included items for this experience — ' +
+          "Mustapha will gladly confirm exactly what is included when you send your request.</div>"
+        : "") +
 
       '<div class="detail-note">💡 This is a <strong>booking request</strong>, not a payment. ' +
       "Mustapha will confirm availability and the price directly with you on WhatsApp.</div>" +
