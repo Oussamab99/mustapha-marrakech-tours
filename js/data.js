@@ -14,6 +14,133 @@ const WHATSAPP_NUMBER = "212699943935"; // Mustapha, international format (no "+
 
 const SERVICES = [
   {
+    id: "airport-transfer",
+    category: "transfer",
+    title: "Airport Transfer — Marrakech Menara",
+    short: "Door-to-door arrival and departure transfers between Marrakech Menara Airport and your hotel or riad, arranged directly with Mustapha.",
+    image: "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/87dc4d91c90e.jpg",
+    duration: "Matched to your flight",
+    departure: "Marrakech Menara Airport (RAK)",
+    location: "Marrakech Menara Airport (RAK)",
+    description:
+      "Mustapha organises private transfers between Marrakech Menara Airport and your hotel, riad or the city's bus and train stations, for arrivals and departures at any hour. Send your flight details on WhatsApp and he will confirm the pickup arrangements and the price directly with you — no payment is taken on this website.",
+    itinerary: [],
+    highlights: [
+      "Arrival and departure transfers",
+      "Marrakech Menara Airport ↔ your hotel, riad or station",
+      "Send your flight number on WhatsApp to arrange pickup",
+      "Price confirmed directly by Mustapha — no online payment"
+    ],
+    includes: [],
+    excludes: []
+  },
+  {
+    id: "marrakech-city",
+    category: "day",
+    title: "Marrakech City Visit",
+    short: "A guided visit of the red city — Jemaa el-Fna, the Koutoubia, the Bahia Palace and the labyrinth of the souks.",
+    image: "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/8efc72b81787.jpg",
+    duration: "Half-day or full day",
+    departure: "Time to suit you",
+    location: "Marrakech medina",
+    description:
+      "Discover Marrakech, the famous red city, with Mustapha: the Koutoubia mosque and its landmark minaret, the Bahia Palace with its painted rooms and courtyards, the lively souks of the medina, and Jemaa el-Fna square — UNESCO intangible heritage — with its storytellers, musicians and food stalls. Half-day and full-day visits are possible, and Mustapha adapts the route to what you most want to see. Confirm the programme and meeting point with him on WhatsApp.",
+    itinerary: [],
+    highlights: [
+      "Jemaa el-Fna square and the Koutoubia minaret",
+      "Bahia Palace and the souks of the medina",
+      "Half-day or full-day, route adapted to you",
+      "Meeting point arranged on WhatsApp"
+    ],
+    includes: [],
+    excludes: []
+  },
+  {
+    id: "jardin-majorelle",
+    category: "day",
+    title: "Jardin Majorelle & Yves Saint Laurent",
+    short: "The iconic cobalt-blue botanical garden created by painter Jacques Majorelle and later restored by Yves Saint Laurent.",
+    image: "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/3c2c63faa284.jpg",
+    duration: "Around 2 hours",
+    departure: "Timed entry — booked in advance",
+    location: "Guéliz district, Marrakech",
+    description:
+      "The Jardin Majorelle is one of the most visited places in Morocco: a botanical garden created by the French painter Jacques Majorelle around his cobalt-blue studio, and later bought and restored by Yves Saint Laurent and Pierre Bergé. Cacti, bamboo, water lilies and the famous blue villa make it a quiet, photogenic stop in the middle of the city. Visitor numbers are limited per time slot, so tickets need to be arranged in advance — send Mustapha a message and he will organise the tickets and the transport.",
+    itinerary: [],
+    highlights: [
+      "Cobalt-blue studio and botanical garden",
+      "Restored by Yves Saint Laurent and Pierre Bergé",
+      "Cacti, bamboo and water-lily ponds",
+      "Tickets and transport arranged by Mustapha"
+    ],
+    includes: [],
+    excludes: []
+  },
+  {
+    id: "imlil",
+    category: "day",
+    title: "Imlil & High Atlas Day Trip",
+    short: "A Berber mountain village at the foot of Toubkal — walnut groves, mule trails, waterfalls and mint tea with a local family.",
+    image: "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/e45c884f4969.jpg",
+    duration: "Full day",
+    departure: "Morning departure — confirm on WhatsApp",
+    location: "High Atlas, about 1.5 hours from Marrakech",
+    description:
+      "Imlil is a Berber village high in the High Atlas, the traditional starting point for treks to Mount Toubkal — at 4,167 metres, the highest peak in North Africa. The village sits among walnut groves and terraced fields, with mule trails leading to viewpoints, waterfalls and neighbouring villages. Mustapha drives you there via Asni, arranges a walk with a local guide or a mule, and stops for mint tea with a village family. Confirm the length of the walk and the lunch arrangements with him on WhatsApp.",
+    itinerary: [],
+    highlights: [
+      "Berber village at the foot of Mount Toubkal",
+      "Walks and mule trails with mountain views",
+      "Mint tea with a local family",
+      "Scenic drive through Asni"
+    ],
+    includes: [],
+    excludes: []
+  },
+  {
+    id: "three-valleys",
+    category: "day",
+    title: "Three Valleys of the Atlas Day Trip",
+    short: "A full-day loop through the foothills of the High Atlas — Berber villages, terraced valleys, waterfalls and panoramic roads.",
+    image: "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/88eba4ec8b79.jpg",
+    duration: "Full day",
+    departure: "Morning departure — confirm on WhatsApp",
+    location: "High Atlas foothills",
+    description:
+      "The Three Valleys excursion links three of the beautiful valleys of the High Atlas foothills in one day: winding roads with constant views of the mountains, Berber villages with their terraced fields, rivers and waterfalls, and stops for mint tea with local families. It is the easiest way to experience everyday mountain life around Marrakech without a long hike. Mustapha adapts the route and the stops to the season and to what you would like to see — confirm the details with him on WhatsApp.",
+    itinerary: [],
+    highlights: [
+      "Three valleys of the High Atlas in one loop",
+      "Berber villages and terraced fields",
+      "Waterfall and viewpoint stops",
+      "Mint tea with local families"
+    ],
+    includes: [],
+    excludes: []
+  },
+  {
+    id: "agafay-dinner",
+    category: "extra",
+    title: "Dinner in the Agafay Desert",
+    short: "An evening in the Agafay stone desert — sunset views, dinner under tents, music and a campfire atmosphere, close to Marrakech.",
+    image: "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/b0e51145c4ea.jpg",
+    duration: "Evening",
+    departure: "Late-afternoon pickup — confirm on WhatsApp",
+    location: "Agafay desert, about 40 minutes from Marrakech",
+    description:
+      "The Agafay is a stone desert of rolling hills just outside Marrakech — Sahara landscapes without the long drive. You leave the city in the late afternoon, watch the sun set over the hills, then sit down to a traditional dinner at a desert camp: tents, carpets, music around the fire. A camel ride can be added on request. Mustapha arranges the whole evening — pickup, the camp and the menu — and confirms all the details with you on WhatsApp.",
+    itinerary: [],
+    highlights: [
+      "Sunset over the Agafay stone desert",
+      "Traditional dinner in a desert camp",
+      "Music and campfire atmosphere",
+      "Optional camel ride",
+      "About 40 minutes from Marrakech"
+    ],
+    includes: [],
+    excludes: []
+  },
+  {
     id: "zagora-2day",
     category: "multi",
     title: "2-Day Sahara Tour to Zagora",
@@ -211,6 +338,7 @@ const SERVICES = [
 
 const CATEGORIES = [
   { id: "all", label: "All experiences" },
+  { id: "transfer", label: "Airport transfers" },
   { id: "day", label: "Day excursions" },
   { id: "multi", label: "Sahara tours" },
   { id: "extra", label: "Short & evening" }
